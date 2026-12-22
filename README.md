@@ -1,6 +1,6 @@
 # Bloom_BY_DM
 
-<img width="512" height="512" alt="icon-512" src="https://github.com/user-attachments/assets/924574b0-9f39-43dc-8b70-95e33adf10cf" />
+<img width="150" height="150" alt="icon-512" src="https://github.com/user-attachments/assets/924574b0-9f39-43dc-8b70-95e33adf10cf" />
 
 **Bloom** is a responsive, offline-first personal dashboard and Progressive Web App (PWA) built with zero external dependencies. Designed with an Apple-inspired frosted glass aesthetic, Bloom adapts seamlessly across phones, tablets, and desktops while keeping all user data, notes, photos, and videos strictly on-device.
 
